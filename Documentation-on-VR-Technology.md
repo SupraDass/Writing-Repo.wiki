@@ -40,7 +40,7 @@ Virtual Reality is one of the technologies with the highest projected potential 
 # Health & Safety
 Most virtual reality systems come with consumer warnings, including seizures; developmental issues in children; trip-and-fall and collision warnings; discomfort; repetitive stress injury; and interference with medical devices. Some users may experience twitches, seizures or blackouts while using VR headsets, even if they do not have a history of epilepsy and have never had blackouts or seizures before. Motion sickness, eyestrain, headaches, and discomfort are the most prevalent short-term adverse effects.
 
-#Some facts you need to know about VR
+# Some facts you need to know about VR
 <div align="left">
         <a href="https://youtu.be/ycV7iFG_l-U">
         <img src="https://user-images.githubusercontent.com/110698189/183262497-824548c4-0b42-446f-9bd0-7fc0fbdd20b2.png"
