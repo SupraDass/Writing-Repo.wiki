@@ -2,12 +2,17 @@
 ![Image of VR](https://github.com/SupraDass/Writing-Repo/blob/main/service_VR.jpg)
 
 # Table of Contents
-1. Virtual-Reality
-2. How to use a VR headset/helmet
-3. Brief History
-4. Future forecast
-5. Health and safety
-6. Some facts you need to know about VR
+[1. Virtual-Reality](https://github.com/SupraDass/Writing-Repo/wiki/Documentation-on-VR-Technology/_edit#virtual-reality)
+
+[2. How to use a VR headset/helmet](https://github.com/SupraDass/Writing-Repo/wiki/Documentation-on-VR-Technology/_edit#how-to-use-a-vr-headsethelmet)
+
+[3. Brief History](https://github.com/SupraDass/Writing-Repo/wiki/Documentation-on-VR-Technology/_edit#how-to-use-a-vr-headsethelmet)
+
+[4. Future forecast](https://github.com/SupraDass/Writing-Repo/wiki/Documentation-on-VR-Technology/_edit#brief-history)
+
+[5. Health and safety](https://github.com/SupraDass/Writing-Repo/wiki/Documentation-on-VR-Technology/_edit#health--safety)
+
+[6. Some facts you need to know about VR](https://github.com/SupraDass/Writing-Repo/wiki/Documentation-on-VR-Technology/_edit#some-facts-you-need-to-know-about-vr)
 
 # Virtual-Reality
 VR or virtual reality is a simulated environment with scenes and objects that appear real, making the user feel immersed in their surroundings. Today, the applications of virtual reality are used in video games, business and education. This simulated environment can be perceived through a VR headset or a VR helmet. [Augmented Reality](https://en.wikipedia.org/wiki/Augmented_reality) is also known to be a commonly used term to be used alongside VR. The engineering, medical and architecture industries seem to take advantage of this technology for both development and training purposes. From guided historical visits to the dissection of a muscle, VR allows us to cross boundaries that would otherwise be unimaginable. With just an [avatar image ](https://www.xrtoday.com/virtual-reality/what-is-an-avatar-in-the-metaverse/#:~:text=VR%20avatars%20%E2%80%93%20A%20VR%20avatar,but%20without%20the%20lower%20limbs.) based on virtual reality, people from anywhere can join the virtual environment in the form of real video as well as an avatar. One can participate in the 3D distributed virtual environment in a form of either a conventional avatar or a real video. This means that virtual reality is no longer science fiction. It is integrated into our present and, in the coming years, it will lead to advances that will shape the future of all industries.
